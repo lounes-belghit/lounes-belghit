@@ -19,7 +19,7 @@
 **`$ interests`** — IoT Security · Pentesting · Cryptography · Network Security
                   ML/AI · Bug Bounty · Web Security · 
 
-**`$ langs`** — Python · JavaScript · TypeScript · C++ · Rust · Java · C . Rust
+**`$ langs`** — Python · JavaScript · TypeScript · C++ · Rust · Java · C . Rust . golang . c 
 
 **`$ contact`** — lounesbelghit16@gmail.com
                   [ORCID](https://orcid.org/0009-0008-3673-7844)
