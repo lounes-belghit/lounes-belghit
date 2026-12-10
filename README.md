@@ -19,7 +19,7 @@
 
 <br/>
 
-<img src="./card.svg" width="300" alt="Lounes Belghit player card" />
+<img src="./radar.svg" width="520" alt="Skills radar: IoT Security 94, Network Security 93, Cryptography 90, Pentesting 88, Deep RL 89, Teaching 91" />
 
 </div>
 
