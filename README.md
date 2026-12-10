@@ -1,12 +1,12 @@
 <div align="center">
 
 ```
- █████╗ ███████╗ █████╗ ██████╗
-██╔══██╗██╔════╝██╔══██╗██╔══██╗
-███████║███████╗███████║██████╔╝
-██╔══██║╚════██║██╔══██║██╔══██╗
-██║  ██║███████║██║  ██║██║  ██║
-╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+██╗      ██████╗ ██╗   ██╗███╗   ██╗███████╗███████╗
+██║     ██╔═══██╗██║   ██║████╗  ██║██╔════╝██╔════╝
+██║     ██║   ██║██║   ██║██╔██╗ ██║█████╗  ███████╗
+██║     ██║   ██║██║   ██║██║╚██╗██║██╔══╝  ╚════██║
+███████╗╚██████╔╝╚██████╔╝██║ ╚████║███████╗███████║
+╚══════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚══════╝
 ```
 
 <a href="https://github.com/lounes-belghit"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=620&lines=Cybersecurity+Researcher+%26+PhD+Candidate;Secure+IoT+%2F+WSN+routing+with+Deep+RL+(PPO);Pentesting+%C2%B7+Cryptography+%C2%B7+Network+Security;Instructor+%E2%80%94+Security%2C+Java%2C+C" alt="Typing SVG" /></a>
@@ -16,6 +16,10 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lounesbelghit16@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/belghit-lounes-138955297)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3673-7844)
+
+<br/>
+
+<img src="./card.svg" width="300" alt="Lounes Belghit player card" />
 
 </div>
 
