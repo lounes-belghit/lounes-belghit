@@ -42,7 +42,7 @@ $ cat ~/teaching
 | Project | Description | Stack |
 |---|---|---|
 | 🔐 [**SecureVault**](https://github.com/lounes-belghit/SecureVault) | Secure file sharing: AES-256 end-to-end encryption, expiring links, audit logs, ClamAV scanning | React · Django · PostgreSQL |
-| 🌐 [**learnns3**](https://github.com/lounes-belghit/learnns3) | Website for learning the ns-3 network simulator from scratch | JavaScript |
+| 🌐 [**learnns3**](https://github.com/lounes-belghit/learnns3) | Interactive course for learning the ns-3 and OMNeT++ network simulators | JavaScript |
 | 🛰️ [**iot-data-set-generator-**](https://github.com/lounes-belghit/iot-data-set-generator-) | Generator for IoT network traffic and attack datasets | Python |
 | 🦀 [**cli_todo_manager**](https://github.com/lounes-belghit/cli_todo_manager) | CLI with a multi-threaded HTTP server, built to teach Rust concurrency | Rust |
 | 📡 [**netscan**](https://github.com/lounes-belghit/netscan) | Lightweight network scanner | Python |
@@ -64,12 +64,3 @@ $ cat ~/teaching
 ![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### 📊 Activity
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=lounes-belghit&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide_title=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lounes-belghit&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages" />
-
-</div>
